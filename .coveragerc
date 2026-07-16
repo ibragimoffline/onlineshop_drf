@@ -1,0 +1,34 @@
+[run]
+branch = True
+source = .
+omit =
+    */migrations/*
+    */tests/*
+    */test_*.py
+    */__init__.py
+    conftest.py
+    manage.py
+    config/asgi.py
+    config/wsgi.py
+    config/settings.py
+    */venv/*
+    */.venv/*
+    */site-packages/*
+    */admin.py
+    */apps.py
+
+[report]
+show_missing = True
+skip_covered = False
+precision = 2
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    def __str__
+    if TYPE_CHECKING:
+    if __name__ == .__main__.:
+    raise NotImplementedError
+
+[html]
+directory = htmlcov
+title = Online Shop Test Coverage

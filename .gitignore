@@ -4,3 +4,8 @@ db.sqlite3
 .venv/
 venv/
 env/
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+media/
